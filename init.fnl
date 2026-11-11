@@ -62,6 +62,7 @@
    "module"
 
    ;; Fennel
+   "accumulate"
    "collect"
    "icollect"
    "each"

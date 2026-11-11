@@ -25,7 +25,7 @@ vim.o["shiftwidth"] = 2
 vim.o["softtabstop"] = 2
 vim.o["expandtab"] = true
 vim.opt.wildignore:append({"*/.git/*", "*/.hg/*", "*/.svn/*", "*.so", "*/node_modules/*"})
-vim.opt.lispwords:append({"foreign-lambda", "foreign-lambda*", "module", "collect", "icollect", "each", "with-open"})
+vim.opt.lispwords:append({"foreign-lambda", "foreign-lambda*", "module", "accumulate", "collect", "icollect", "each", "with-open"})
 vim.o["mouse"] = nil
 do
   local base24_setter = vim.fs.normalize("~/.vimrc_background")
@@ -104,15 +104,15 @@ vim.keymap.set("n", "<C-p>", _4_)
 vim.g["sexp_filetypes"] = "clojure,scheme,lisp,fennel,janet"
 local function binding(keys, command, description)
   if (nil == description) then
-    _G.error("Missing argument description on init.fnl:244", 2)
+    _G.error("Missing argument description on init.fnl:245", 2)
   else
   end
   if (nil == command) then
-    _G.error("Missing argument command on init.fnl:244", 2)
+    _G.error("Missing argument command on init.fnl:245", 2)
   else
   end
   if (nil == keys) then
-    _G.error("Missing argument keys on init.fnl:244", 2)
+    _G.error("Missing argument keys on init.fnl:245", 2)
   else
   end
   return {"n", ("<localleader>" .. keys), ("<cmd>" .. command .. "<cr>"), {desc = description}}
