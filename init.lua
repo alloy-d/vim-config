@@ -39,7 +39,7 @@ end
 local function _2_()
   return vim.treesitter.start()
 end
-vim.api.nvim_create_autocmd("FileType", {pattern = {"svelte", "swift"}, callback = _2_})
+vim.api.nvim_create_autocmd("FileType", {pattern = {"svelte", "swift", "tex"}, callback = _2_})
 vim.keymap.set("n", "[d", vim.diagnostic.goto_prev, {})
 vim.keymap.set("n", "]d", vim.diagnostic.goto_next, {})
 local function on_lsp_attach(ev)
